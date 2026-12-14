@@ -1,0 +1,6 @@
+{
+  "name": "SELMA Resto & Cafe — QR Self-Ordering",
+  "description": "Demo pemesanan mandiri QR meja dan simulasi layar kasir/dapur real-time untuk SELMA Resto & Cafe (Kota Banjar).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
